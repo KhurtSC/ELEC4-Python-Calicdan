@@ -1,0 +1,50 @@
+def divide():
+    try:
+        first = float(input("Enter the first number: "))
+        second = float(input("Enter the second number: "))
+        result = first / second
+    except ValueError:
+        print("Error: please enter numbers only.")
+    except ZeroDivisionError:
+        print("Error: you cannot divide by zero.")
+    else:
+        print(f"{first} / {second} = {result}")
+    finally:
+        print("Division finished.")
+
+
+def open_file():
+    file_name = input("Enter the file name: ")
+    try:
+        with open(file_name) as file:
+            contents = file.read()
+    except FileNotFoundError:
+        print(f"Error: '{file_name}' was not found.")
+    except UnicodeDecodeError:
+        print("Error: this file is not a readable text file.")
+    except OSError:
+        print("Error: this file cannot be opened.")
+    else:
+        print(f"\n--- Contents of {file_name} ---")
+        print(contents)
+    finally:
+        print("File operation finished.")
+
+
+# ---------- Menu ----------
+while True:
+    print("\n=== Safe Menu Program ===")
+    print("1. Divide two numbers")
+    print("2. Open a file")
+    print("3. Exit")
+    choice = input("Choose (1-3): ")
+
+    if choice == "1":
+        divide()
+    elif choice == "2":
+        open_file()
+    elif choice == "3":
+        print("Goodbye!")
+        break
+    else:
+        print("Invalid choice. Please enter 1, 2, or 3.")
