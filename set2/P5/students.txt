@@ -1,0 +1,6 @@
+435-454|John Doe|BSIT|98.0
+897-9733|jane doe|BSCS|89.0
+343-937|Elias Edit|BSIT|89.0
+c455-834|Elliot Patrick|BSBA|98.0
+934-354|John Kirk|BSAB|99.0
+343-78g|James Bond|BSOT|99.0
